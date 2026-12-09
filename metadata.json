@@ -1,0 +1,6 @@
+{
+  "name": "ANA 360",
+  "description": "Жүкті әйелді есепке тұрудан босануға дейін сүйемелдейтін жүйе: әйел, дәрігер және күйеуінің өзара байланысқан цифрлық кабинеті.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
